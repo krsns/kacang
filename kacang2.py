@@ -77,8 +77,7 @@ print("=" * 40)
 
 while True:
     try:
-        num = int(input("
-Mau bikin berapa agent? (1-50): "))
+        num = int(input( Mau bikin berapa agent? (1-50): "))
         if 1 <= num <= 50:
             break
         print("Masukkan angka antara 1-50")
